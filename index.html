@@ -10,9 +10,9 @@
 <meta property="og:image" content="/og.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>Group Wrapped</title>
-<link rel="preload" as="image" href="img/stadium.webp">
-<link rel="preload" as="font" type="font/woff2" href="fonts/barlow-condensed-latin-900-italic.woff2" crossorigin>
-<style>@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/barlow-condensed-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:800;font-display:swap;src:url(fonts/barlow-condensed-latin-800-normal.woff2) format('woff2')}@font-face{font-family:'Barlow Condensed';font-style:italic;font-weight:800;font-display:swap;src:url(fonts/barlow-condensed-latin-800-italic.woff2) format('woff2')}@font-face{font-family:'Barlow Condensed';font-style:italic;font-weight:900;font-display:swap;src:url(fonts/barlow-condensed-latin-900-italic.woff2) format('woff2')}@font-face{font-family:'Barlow';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/barlow-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Barlow';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/barlow-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Barlow';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/barlow-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Barlow';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/barlow-latin-700-normal.woff2) format('woff2')}</style>
+<link rel="preload" as="image" href="media/stadium.webp">
+<link rel="preload" as="font" type="font/woff2" href="type/barlow-condensed-latin-900-italic.woff2" crossorigin>
+<style>@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:600;font-display:swap;src:url(type/barlow-condensed-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:800;font-display:swap;src:url(type/barlow-condensed-latin-800-normal.woff2) format('woff2')}@font-face{font-family:'Barlow Condensed';font-style:italic;font-weight:800;font-display:swap;src:url(type/barlow-condensed-latin-800-italic.woff2) format('woff2')}@font-face{font-family:'Barlow Condensed';font-style:italic;font-weight:900;font-display:swap;src:url(type/barlow-condensed-latin-900-italic.woff2) format('woff2')}@font-face{font-family:'Barlow';font-style:normal;font-weight:400;font-display:swap;src:url(type/barlow-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Barlow';font-style:normal;font-weight:500;font-display:swap;src:url(type/barlow-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Barlow';font-style:normal;font-weight:600;font-display:swap;src:url(type/barlow-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Barlow';font-style:normal;font-weight:700;font-display:swap;src:url(type/barlow-latin-700-normal.woff2) format('woff2')}</style>
 <style>
 /* VOICE: matchday under floodlights, loud and proud
    IDEA: a stadium broadcast of the group's season, awards dealt as player trading cards
@@ -38,7 +38,7 @@ select{font:600 16px Barlow,system-ui,sans-serif;min-height:48px;max-width:100%;
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
 
 <header class="stad"><style>
-.stad{position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(3,5,14,.88),rgba(3,5,14,.45) 55%,rgba(3,5,14,.15)),linear-gradient(transparent 60%,var(--bg)),url(img/stadium.webp) 50% 60%/cover no-repeat,linear-gradient(#02040b,#071438 58%,#04060d)}
+.stad{position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(3,5,14,.88),rgba(3,5,14,.45) 55%,rgba(3,5,14,.15)),linear-gradient(transparent 60%,var(--bg)),url(media/stadium.webp) 50% 60%/cover no-repeat,linear-gradient(#02040b,#071438 58%,#04060d)}
 .beam{position:absolute;top:0;height:100%;width:100%;pointer-events:none;background:linear-gradient(rgba(210,230,255,.32),rgba(210,230,255,0) 85%);filter:blur(8px)}
 .beam.l{clip-path:polygon(9% 0,15% 0,62% 100%,22% 100%)}.beam.r{clip-path:polygon(85% 0,91% 0,78% 100%,38% 100%)}
 .rig{position:absolute;top:86px;width:clamp(90px,12vw,150px);pointer-events:none}.rig.l{left:3%}.rig.r{right:3%}
@@ -230,7 +230,7 @@ textarea{width:100%;min-height:220px;font:500 16px/1.5 Barlow,system-ui,sans-ser
   <button id="clear">Clear everything</button>
 </div></footer>
 
-<script src="vendor/jszip.min.js" defer></script>
+<script src="js/jszip.min.js" defer></script>
 <script id="core">
 const W={};
 {//CORE
@@ -360,10 +360,10 @@ cal:`<defs><linearGradient id="ca-p" y2="1" x2="0"><stop offset="0" stop-color="
 shield:`<defs><linearGradient id="sh-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b6f6ff"/><stop offset=".5" stop-color="#38e1ff"/><stop offset="1" stop-color="#0a4f7a"/></linearGradient><linearGradient id="sh-l" y2="1" x2="0"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#b9c3da"/></linearGradient></defs><ellipse cx="60" cy="112" rx="30" ry="5" fill="#000" opacity=".45"/><path d="M64 14l38 14v28c0 26-16 44-38 56-22-12-38-30-38-56V28z" fill="#06324d"/><path d="M60 10l38 14v28c0 26-16 44-38 56-22-12-38-30-38-56V24z" fill="url(#sh-g)"/><path d="M50 52v-8a10 10 0 0 1 20 0v8" fill="none" stroke="#06324d" stroke-width="6"/><rect x="42" y="50" width="36" height="28" rx="5" fill="url(#sh-l)"/><circle cx="60" cy="62" r="4" fill="#06324d"/><path d="M30 30c2 20 6 34 16 46" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".45" fill="none"/>`
 };
 const svg=n=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">${IC[n]}</svg>`;
-const paint=root=>root.querySelectorAll('.ico[data-i]:empty').forEach(e=>{const n=e.dataset.i,i=new Image();i.alt='';i.decoding='async';i.onerror=()=>{e.innerHTML=svg(n)};i.src='img/'+n+'.webp';e.appendChild(i)});
+const paint=root=>root.querySelectorAll('.ico[data-i]:empty').forEach(e=>{const n=e.dataset.i,i=new Image();i.alt='';i.decoding='async';i.onerror=()=>{e.innerHTML=svg(n)};i.src='media/'+n+'.webp';e.appendChild(i)});
 paint(document);
 const IMG={};
-const iconImg=n=>IMG[n]||(IMG[n]=new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>{if(!IC[n])return no();const j=new Image();j.onload=()=>ok(j);j.onerror=no;j.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg(n))};i.src='img/'+n+'.webp'}));
+const iconImg=n=>IMG[n]||(IMG[n]=new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>{if(!IC[n])return no();const j=new Image();j.onload=()=>ok(j);j.onerror=no;j.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg(n))};i.src='media/'+n+'.webp'}));
 
 function sample(){
   let s=48271;const R=()=>(s=(s*16807)%2147483647)/2147483647,pick=a=>a[Math.floor(R()*a.length)];
@@ -648,10 +648,10 @@ const TIERS=[{t:'gold',tier:'Gold',badge:'MVP',img:'player',ico:'trophy',name:'E
   {t:'bronze',tier:'Bronze',badge:'Night owl',img:'player3',ico:'moon',name:'Night owl',kick:'48 messages after midnight',s:[['48','Late msgs'],['17','Games'],['5','Best run']]}];
 {const flip=$('flip');if(flip){const faces=[...flip.querySelectorAll('.face')],gl=$('glow');let k=0,deg=0,vis=0;
   for(let i=0;i<13;i++){const e=document.createElement('i');e.className='edge';e.setAttribute('aria-hidden','true');e.style.transform=`translateZ(${(-6.5+i*13/12).toFixed(2)}px)`;flip.prepend(e)}
-  const fill=(el,t)=>{el.className='face '+(el===faces[1]?'f1 ':'f0 ')+t.t;el.innerHTML=`<div class="tci"><div class="tct"><b>${CROWN}${t.badge}</b><span>${t.tier} card</span></div><div class="tcp"><img src="img/${t.img}.webp" alt=""><span class="ico" data-i="${t.ico}"></span></div><div class="tcn">${t.name}</div><div class="tck">${t.kick}</div><div class="tcs">${t.s.map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join('')}</div></div>`;paint(el)};
+  const fill=(el,t)=>{el.className='face '+(el===faces[1]?'f1 ':'f0 ')+t.t;el.innerHTML=`<div class="tci"><div class="tct"><b>${CROWN}${t.badge}</b><span>${t.tier} card</span></div><div class="tcp"><img src="media/${t.img}.webp" alt=""><span class="ico" data-i="${t.ico}"></span></div><div class="tcn">${t.name}</div><div class="tck">${t.kick}</div><div class="tcs">${t.s.map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join('')}</div></div>`;paint(el)};
   const deco=()=>{gl.className='glow '+TIERS[k].t;flip.className='flip '+TIERS[k].t;faces.forEach((f,i)=>f.setAttribute('aria-hidden',i!==vis))};
   fill(faces[0],TIERS[0]);fill(faces[1],TIERS[1]);deco();
-  ['player2','player3'].forEach(n=>{const i=new Image();i.src='img/'+n+'.webp'});
+  ['player2','player3'].forEach(n=>{const i=new Image();i.src='media/'+n+'.webp'});
   if(!still.matches)setInterval(()=>{if(document.hidden)return;k=(k+1)%3;deg+=180;flip.style.transform=`rotateY(${deg}deg)`;vis^=1;deco();setTimeout(()=>fill(faces[vis^1],TIERS[(k+1)%3]),1200)},4200)}}
 
 }

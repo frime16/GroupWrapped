@@ -14,7 +14,7 @@ Fonts and the zip reader are bundled in this repo, so the page loads nothing fro
 ## Files
 
 - `index.html` – the whole app
-- `img/` – images and 3D icons
-- `fonts/` – Barlow and Barlow Condensed (SIL Open Font License)
-- `vendor/jszip.min.js` – JSZip 3.10.1 (MIT), for .zip exports
+- `media/` – images and 3D icons
+- `type/` – Barlow and Barlow Condensed (SIL Open Font License)
+- `js/jszip.min.js` – JSZip 3.10.1 (MIT), for .zip exports
 - `vercel.json` – security headers for Vercel
