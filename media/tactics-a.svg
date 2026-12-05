@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1100"><defs><filter id="ch" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter>
+<marker id="ah" viewBox="0 0 12 12" refX="8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1L10 6L1 11" fill="none" stroke="rgba(232,240,255,.075)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="av" viewBox="0 0 12 12" refX="8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1L10 6L1 11" fill="none" stroke="rgba(200,255,0,.11)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<g filter="url(#ch)" fill="none" stroke="rgba(232,240,255,.075)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="60" y="60" width="880" height="980"/><path d="M60 1040h880"/><path d="M290 60v190h420V60M400 60v70h200V60"/><path d="M420 250a95 95 0 0 0 160 0"/><circle cx="500" cy="190" r="4" fill="rgba(232,240,255,.075)"/>
+<path d="M60 1040a110 110 0 0 1 0 0M380 1040a120 120 0 0 1 240 0"/>
+<path d="M236 706L264 734M264 706L236 734"/><path d="M506 626L534 654M534 626L506 654"/><path d="M746 546L774 574M774 546L746 574"/><path d="M406 866L434 894M434 866L406 894"/>
+<circle cx="330" cy="520" r="15"/><circle cx="560" cy="470" r="15"/><circle cx="690" cy="380" r="15"/><circle cx="450" cy="330" r="15"/>
+<path d="M250 700C230 560 300 430 420 380" marker-end="url(#ah)"/>
+<path d="M760 540C780 430 700 330 590 290" stroke-dasharray="14 14" marker-end="url(#ah)"/>
+<path d="M420 860C470 800 500 740 515 670" marker-end="url(#ah)"/>
+<path d="M520 620Q520 560 540 520" stroke-dasharray="10 12"/>
+</g>
+<g filter="url(#ch)" fill="none" stroke="rgba(200,255,0,.11)" stroke-width="4" stroke-linecap="round"><path d="M520 630C560 520 540 330 500 170" marker-end="url(#av)"/><circle cx="500" cy="150" r="26"/></g>
+<g filter="url(#ch)" fill="none" stroke="rgba(232,240,255,.06)" stroke-width="2"><path d="M120 980l40-40M160 980l40-40M200 980l40-40M240 980l40-40"/></g>
+</svg>

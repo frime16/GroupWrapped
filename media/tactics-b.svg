@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820"><defs><filter id="ch" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter>
+<marker id="ah" viewBox="0 0 12 12" refX="8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1L10 6L1 11" fill="none" stroke="rgba(232,240,255,.075)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="av" viewBox="0 0 12 12" refX="8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1L10 6L1 11" fill="none" stroke="rgba(200,255,0,.11)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<g filter="url(#ch)" fill="none" stroke="rgba(232,240,255,.075)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="50" y="50" width="1100" height="720"/><path d="M600 50v720"/><circle cx="600" cy="410" r="95"/><circle cx="600" cy="410" r="4" fill="rgba(232,240,255,.075)"/>
+<path d="M50 250h170v320H50M50 335h60v150H50M1150 250h-170v320h170M1150 335h-60v150h60"/>
+<path d="M220 345a80 80 0 0 1 0 130M980 345a80 80 0 0 0 0 130"/>
+<circle cx="330" cy="230" r="15"/><circle cx="330" cy="600" r="15"/><circle cx="470" cy="410" r="15"/><circle cx="760" cy="260" r="15"/><circle cx="800" cy="560" r="15"/>
+<path d="M866 396L894 424M894 396L866 424"/><path d="M676 396L704 424M704 396L676 424"/><path d="M936 166L964 194M964 166L936 194"/><path d="M926 636L954 664M954 636L926 664"/>
+<path d="M330 600C420 700 640 700 790 590" stroke-dasharray="16 14" marker-end="url(#ah)"/>
+<path d="M470 410H660" marker-end="url(#ah)"/>
+<path d="M760 260C860 200 960 260 1010 340" marker-end="url(#ah)"/>
+</g>
+<g filter="url(#ch)" fill="none" stroke="rgba(200,255,0,.11)" stroke-width="4" stroke-linecap="round"><path d="M330 230C520 110 760 120 930 300" marker-end="url(#av)"/></g>
+<g filter="url(#ch)" stroke="rgba(232,240,255,.06)" stroke-width="2"><path d="M640 80l60 60M680 80l60 60M720 80l60 60M760 80l60 60M800 80l40 40"/></g>
+</svg>
